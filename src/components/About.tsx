@@ -2,24 +2,15 @@ import SectionHead from './SectionHead'
 import Tag from './Tag'
 
 const skills = [
-  'HTML5',
-  'CSS3',
+  'HTML & CSS',
   'JavaScript',
   'TypeScript',
-  'Markdown',
-  'Vue.js',
   'React',
+  'Vue.js',
   'Nuxt',
   'Tailwind CSS',
   'Vite',
-  'pnpm',
-  'npm',
-  'Git',
-  'GitHub',
-  'GitHub Actions',
-  'Vercel',
-  'ESLint',
-  'Prettier',
+  'Git & GitHub',
   'Figma',
 ]
 
