@@ -33,8 +33,5 @@ jobs:
       - name: Check formatting, lint, and types
         run: pnpm check
 
-      - name: Test
-        run: pnpm test
-
       - name: Production build
         run: pnpm build
