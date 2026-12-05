@@ -30,10 +30,6 @@ export default function Projects() {
             )
           })}
         </div>
-        <p className="mt-3.5 text-[10px] text-mute">
-          Featured repositories are linked directly to GitHub. Explore the profile for more
-          projects.
-        </p>
       </div>
     </section>
   )
