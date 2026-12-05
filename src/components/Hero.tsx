@@ -32,7 +32,7 @@ export default function Hero() {
         <p className="mt-3.5 text-[10px] text-mute">CREATE / IMPROVE / REPEAT</p>
       </div>
       <div
-        className={`relative flex min-h-75 items-center justify-center overflow-hidden border border-[#292929] bg-[radial-gradient(ellipse_at_50%_38%,#252525_0%,#111_48%,#0b0b0b_76%)] tab:min-h-90 ${ring}`}
+        className={`relative flex min-h-75 items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_at_50%_38%,#1e1e1e_0%,#0f0f0f_48%,#090909_76%)] tab:min-h-90 ${ring}`}
       >
         <img
           src="/logo.webp"

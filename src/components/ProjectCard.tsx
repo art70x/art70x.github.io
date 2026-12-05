@@ -17,13 +17,13 @@ export default function ProjectCard({ icon: Glyph, name, href, description, tags
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="flex min-h-52.5 flex-col border border-[#2d2d2d] bg-[linear-gradient(145deg,#171717,#101010)] p-6.25 transition duration-200 hover:-translate-y-0.75 hover:border-[#777]"
+      className="group flex min-h-52.5 flex-col border border-[#2d2d2d] bg-[linear-gradient(145deg,#171717,#101010)] p-6.25 transition duration-200 hover:-translate-y-0.75 hover:border-[#777] hover:bg-[linear-gradient(145deg,#1c1c1c,#131313)]"
     >
       <div className="flex items-center justify-between gap-3">
         <div className="grid size-9.5 place-items-center border border-[#444] text-[#ddd]">
           <Glyph size={21} aria-hidden />
         </div>
-        <span className="text-[#888]">
+        <span className="text-[#888] transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
           <ArrowUpRightIcon size={20} aria-hidden />
         </span>
       </div>

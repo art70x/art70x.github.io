@@ -22,7 +22,7 @@ export default function Contact() {
             projects.
           </p>
         </div>
-        <div className="flex flex-wrap gap-3">
+        <div className="flex flex-col gap-2.5 tab:flex-row tab:flex-wrap tab:gap-3">
           {links.map(({ label, href, primary }) => (
             <Btn key={label} href={href} primary={primary}>
               {label} <ArrowUpRightIcon size="1.15em" aria-hidden />

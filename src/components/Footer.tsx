@@ -2,7 +2,7 @@ import { ArrowUpIcon, ArrowUpRightIcon } from '@phosphor-icons/react'
 
 export default function Footer() {
   return (
-    <footer className="wrap flex flex-col items-start justify-between gap-4.5 pt-6.25 pb-8 text-[10px] tracking-[.08em] text-mute tab:flex-row tab:items-center">
+    <footer className="wrap flex flex-col items-start justify-between gap-4.5 border-t border-line pt-8 pb-8 text-[10px] tracking-[.08em] text-mute tab:flex-row tab:items-center">
       <span>&copy; {new Date().getFullYear()} ART70X / CREATE, IMPROVE, REPEAT</span>
       <div className="flex gap-4.5">
         <a
