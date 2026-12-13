@@ -41,6 +41,7 @@
     "vite": "catalog:",
     "vite-plus": "catalog:"
   },
+  "packageManager": "pnpm@12.29.0",
   "intent": {
     "skills": [
       "*"
