@@ -1,3 +1,4 @@
+import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 import Tag from './Tag'
 
@@ -24,7 +25,7 @@ const principles = [
 export default function About() {
   return (
     <section id="about" className="section">
-      <div className="wrap">
+      <Reveal className="wrap">
         <SectionHead eyebrow="A little about me" title="Learning by building." />
         <div className="grid grid-cols-1 gap-6.25 tab:grid-cols-2 tab:gap-12.5">
           <div className="max-w-135 text-sm text-[#aaa]">
@@ -56,7 +57,7 @@ export default function About() {
             ))}
           </div>
         </div>
-      </div>
+      </Reveal>
     </section>
   )
 }

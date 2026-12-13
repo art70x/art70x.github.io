@@ -1,6 +1,7 @@
-import { GITHUB_USER, featured } from '../data/projects'
+import { username, featured } from '../data/projects'
 import { useRepos } from '../data/useRepos'
 import ProjectCard from './ProjectCard'
+import Reveal from './Reveal'
 import SectionHead from './SectionHead'
 
 export default function Projects() {
@@ -8,7 +9,7 @@ export default function Projects() {
 
   return (
     <section id="work" className="section">
-      <div className="wrap">
+      <Reveal className="wrap">
         <SectionHead
           eyebrow="Selected projects"
           title="Tools I’ve been building."
@@ -23,14 +24,14 @@ export default function Projects() {
                 key={p.name}
                 icon={p.icon}
                 name={p.name}
-                href={repo?.html_url ?? `https://github.com/${GITHUB_USER}/${p.name}`}
+                href={repo?.html_url ?? `https://github.com/${username}/${p.name}`}
                 description={repo?.description || p.description}
                 tags={lang && !p.tags.includes(lang) ? [lang, ...p.tags] : p.tags}
               />
             )
           })}
         </div>
-      </div>
+      </Reveal>
     </section>
   )
 }

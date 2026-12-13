@@ -9,11 +9,11 @@ export default function Footer() {
           href="https://github.com/art70x"
           target="_blank"
           rel="noreferrer"
-          className="hover:text-white"
+          className="transition-colors duration-150 ease-out hover:text-white"
         >
           GITHUB <ArrowUpRightIcon size="1.15em" aria-hidden className="inline align-[-.12em]" />
         </a>
-        <a href="#home" className="hover:text-white">
+        <a href="#home" className="transition-colors duration-150 ease-out hover:text-white">
           BACK TO TOP <ArrowUpIcon size="1.15em" aria-hidden className="inline align-[-.12em]" />
         </a>
       </div>
