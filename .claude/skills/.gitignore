@@ -1,8 +1,7 @@
 # pnpm
 /devtools-vite-plugin
-/migrate-from-react-router
-/react-router
-/router-plugin
-/router-query
-/taze
+/pnpm-@tanstack+react-router-migrate-from-react-router
+/pnpm-@tanstack+react-router-react-router
+/pnpm-@tanstack+react-router-router-query
+/pnpm-@tanstack+router-plugin-router-plugin
 # pnpm end
