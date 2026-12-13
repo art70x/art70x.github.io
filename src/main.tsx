@@ -3,7 +3,7 @@ import ReactDOM from 'react-dom/client'
 
 import { getRouter } from './router'
 
-import '@/main.css'
+import '@/css/main.css'
 
 const router = getRouter()
 

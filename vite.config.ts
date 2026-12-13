@@ -1,32 +1,13 @@
 import tailwindcss from '@tailwindcss/vite'
+// vp migrate: merged .oxlintrc.json (25f39657e8e0509b0a576e70a6f642f9).
 import { devtools } from '@tanstack/devtools-vite'
 import { tanstackRouter } from '@tanstack/router-plugin/vite'
 import viteReact from '@vitejs/plugin-react'
 import { defineConfig, lazyPlugins } from 'vite-plus'
 
-export default defineConfig({
+const config = defineConfig({
   staged: {
     '*': 'vp check --fix',
-  },
-  fmt: {
-    semi: false,
-    singleQuote: true,
-    tabWidth: 2,
-    printWidth: 100,
-    sortTailwindcss: {
-      stylesheet: './src/main.css',
-      functions: ['clsx', 'cn'],
-      preserveWhitespace: true,
-      preserveDuplicates: true,
-    },
-    cssDeclarationSorterOrder: 'frakto',
-    cssDeclarationSorterKeepOverrides: false,
-    sortImports: {
-      type: 'natural',
-      order: 'asc',
-    },
-    sortPackageJson: true,
-    ignorePatterns: ['package-lock.json', 'pnpm-lock.yaml', 'yarn.lock'],
   },
   lint: {
     plugins: ['oxc', 'typescript', 'unicorn', 'import'],
@@ -260,22 +241,37 @@ export default defineConfig({
       },
     ],
   },
+  fmt: {
+    semi: false,
+    singleQuote: true,
+    tabWidth: 2,
+    printWidth: 100,
+    sortTailwindcss: {
+      stylesheet: './src/css/main.css',
+      functions: ['clsx', 'cn'],
+      preserveWhitespace: true,
+      preserveDuplicates: true,
+    },
+    cssDeclarationSorterOrder: 'frakto',
+    cssDeclarationSorterKeepOverrides: false,
+    sortImports: {
+      type: 'natural',
+      order: 'asc',
+    },
+    sortPackageJson: true,
+    ignorePatterns: ['package-lock.json', 'pnpm-lock.yaml', 'yarn.lock'],
+  },
   server: {
     port: 3000,
   },
   base: '/',
-  resolve: {
-    tsconfigPaths: true,
-  },
+  resolve: { tsconfigPaths: true },
   plugins: lazyPlugins(() => [
-    devtools({
-      removeDevtoolsOnBuild: true,
-    }),
-    tanstackRouter({
-      target: 'react',
-      autoCodeSplitting: true,
-    }),
-    viteReact(),
+    devtools(),
     tailwindcss(),
+    tanstackRouter({ target: 'react', autoCodeSplitting: true }),
+    viteReact(),
   ]),
 })
+
+export default config
