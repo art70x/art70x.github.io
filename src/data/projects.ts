@@ -6,7 +6,7 @@ import {
 } from '@phosphor-icons/react'
 import type { Icon } from '@phosphor-icons/react'
 
-export const GITHUB_USER = 'art70x'
+export const username = 'art70x'
 
 export type Featured = {
   /** GitHub repo name; matched case-insensitively against the live API. */
@@ -26,7 +26,7 @@ export const featured: Array<Featured> = [
     tags: ['TypeScript', 'Math tools', 'Web app'],
   },
   {
-    name: 'json-builder',
+    name: 'arraykit',
     icon: BracketsCurlyIcon,
     description:
       'A visual way to construct JSON objects and arrays, preview results, reorder fields, and work with datasets.',
